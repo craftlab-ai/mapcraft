@@ -14,7 +14,7 @@ A second, smaller example ships with everything needed to reproduce it end to en
 
 | Video | Length | Language | Topic |
 |---|---|---|---|
-| [origem-do-natal-v2](examples/natal-origin/origem-do-natal-v2.mp4) | 62 s | PT-BR | The origin of Christmas: why December 25 |
+| [origem-do-natal-v2](https://github.com/user-attachments/assets/a8bcab69-f280-4c0e-bdff-f269273dc5a4) | 62 s | PT-BR | The origin of Christmas: why December 25 |
 | [cabral-1500](examples/cabral-1500/) | 14 s | English | Cabral's voyage to Brazil, 1500 (render it with the example, video lands in the folder) |
 
 Landing page: https://craftlab-ai.github.io/mapcraft/ (source in [docs/index.html](docs/index.html)) · Part of [CraftLab AI](https://github.com/craftlab-ai).
