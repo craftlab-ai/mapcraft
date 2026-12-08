@@ -1,6 +1,6 @@
 # Example: The Origin of Christmas (PT-BR)
 
-`origem-do-natal-v2.mp4` (62 s, 1280x720, Brazilian Portuguese narration): why
+[Watch the video](https://github.com/user-attachments/assets/a8bcab69-f280-4c0e-bdff-f269273dc5a4) (62 s, 1280x720, Brazilian Portuguese narration): why
 Christmas is on December 25, from Bethlehem and Sextus Julius Africanus to
 Sol Invictus, the calendar of 354, the Epiphany in the East and Charlemagne's
 coronation on Christmas Day 800.
