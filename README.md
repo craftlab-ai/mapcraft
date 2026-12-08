@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/banner-readme.png" alt="CraftLab AI - mapcraft: animated map stories, drawn in code" width="1000">
+</p>
+
 # mapcraft: animated map-story videos, drawn fully in code
 
 Open source agent Skill and engine that turns a short script and a voiceover into an MP4 map story: one engraved paper map, a flying camera, halftone cut-out props, dashed routes, marker-highlight and ransom-note titles, soft paper sounds and a generative, rights-free music bed. Python + numpy + OpenCV + Pillow + FFmpeg, MIT.
@@ -17,7 +21,7 @@ A second, smaller example ships with everything needed to reproduce it end to en
 | [origem-do-natal-v2](https://github.com/user-attachments/assets/a8bcab69-f280-4c0e-bdff-f269273dc5a4) | 62 s | PT-BR | The origin of Christmas: why December 25 |
 | [cabral-1500](examples/cabral-1500/) | 14 s | English | Cabral's voyage to Brazil, 1500 (render it with the example, video lands in the folder) |
 
-Landing page: https://craftlab-ai.github.io/mapcraft/ (source in [docs/index.html](docs/index.html)) · Part of [CraftLab AI](https://github.com/craftlab-ai).
+Landing page: https://craftlab-ai.github.io/mapcraft/ (source in [docs/index.html](docs/index.html)) · Part of [CraftLab AI](https://github.com/craftlab-ai) - open-source AI agent tools, crafted in Brazil.
 
 ## Scenes
 
